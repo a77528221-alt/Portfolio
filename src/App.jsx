@@ -51,7 +51,7 @@ const PORTFOLIO_DATA = {
       period: "2026.09.14 - 2026.10.08 (총 25일)",
       role: "4인 팀 (팀장) · 백엔드 & 풀스택 (캘린더·가족·알림 담당)",
       summary:
-        "처방전 OCR·DUR(의약품안전사용서비스) 분석을 바탕으로 개인 및 가족 그룹의 복약 스케줄과 실시간 알림을 통합 관리하는 웹/PWA 서비스입니다.",
+        "처방전 OCR·DUR(의약품안전사용서비스) 분석을 바탕으로 개인 및 가족 그룹의 복약 스케줄과 실시간 알림을 통합 관리하는 웹/PWA 서비스입니다. 체험판은 첫 접속 시 30초 정도 걸릴 수 있습니다.",
       tags: [
         "Java",
         "Spring Framework",
@@ -79,7 +79,7 @@ const PORTFOLIO_DATA = {
       links: {
         github: "https://github.com/a77528221-alt/Jette-Yak",
         docs: "",
-        demo: "https://34-64-159-225.sslip.io/",
+        demo: "https://jette-yak-portfolio-demo.onrender.com/login",
         video: "https://youtu.be/I-fsd66Os_8",
       },
     },
