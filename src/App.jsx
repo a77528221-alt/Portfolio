@@ -3,7 +3,7 @@ import "./App.css";
 
 // ============================================================================
 // ✏️ [포트폴리오 데이터 수정 영역]
-// 아래 데이터(프로필, 기술 스택, 프로젝트 3개)의 텍스트와 링크만 수정하면
+// 아래 데이터(프로필, 기술 스택, 프로젝트)의 텍스트와 링크만 수정하면
 // 화면에 자동으로 깔끔하게 반영됩니다.
 // ============================================================================
 const PORTFOLIO_DATA = {
@@ -23,7 +23,7 @@ const PORTFOLIO_DATA = {
   skillCategories: [
     {
       category: "Languages & Web",
-      skills: ["Java", "SQL", "JavaScript", "HTML/CSS"],
+      skills: ["Java", "Python", "SQL", "JavaScript", "HTML/CSS"],
     },
     {
       category: "OS",
@@ -31,7 +31,14 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Framework + Library",
-      skills: ["Spring Framework", "Spring Boot", "MyBatis", "React", "JSP"],
+      skills: [
+        "Spring Framework",
+        "Spring Boot",
+        "MyBatis",
+        "FastAPI",
+        "React",
+        "JSP",
+      ],
     },
     {
       category: "Database",
@@ -96,6 +103,47 @@ const PORTFOLIO_DATA = {
     {
       id: 2,
       number: "02",
+      title: "클라우드 악성코드 탐지 시스템",
+      period: "2026.11.26 - 2026.12.11 (총 16일)",
+      role: "3인 팀 · 팀원",
+      summary:
+        "파일에서 뽑은 특징값을 AI 모델로 분석해 악성 여부를 판정하고, 위험한 파일의 격리 여부와 검사 기록을 관리하는 웹 서비스입니다.",
+      notice: "",
+      tags: ["Python", "FastAPI", "MySQL", "scikit-learn", "XGBoost", "React"],
+      // 팀 공개 저장소의 대시보드 화면 (특정 커밋으로 고정)
+      image:
+        "https://raw.githubusercontent.com/EDaegam/cloud-malware-predictive-detection/fe999dc53ff0d143250e987931b56aaa2153e6af/app/frontend/public/slides/dashboard.png",
+      features: [
+        "5개 모델을 같은 조건에서 비교해 최종 모델(XGBoost) 선정",
+        "JSON 단건 검사와 CSV 일괄 검사",
+        "악성 판정 근거와 검사 현황을 보여주는 대시보드",
+        "승인제 회원가입과 관리자·일반 사용자 권한 구분",
+      ],
+      myRoles: [
+        "회원·세션·관리자 기록 DB 설계 및 가입·로그인·권한 관리 API 구현",
+        "비밀번호 해시 저장, 로그인 5회 실패 시 15분 잠금, 본인 검사 결과만 조회하도록 접근 제한",
+        "JSON 단건 검사 API와 화면 구현, 담당 기능의 테스트 코드 작성",
+        "Random Forest 모델 실험(테스트 F1 0.990) 및 약 12만 건 데이터로 최종 모델 재검증(F1 0.997)",
+      ],
+      troubleshooting: {
+        title: "중계 서버를 거치면 유지되지 않는 로그인",
+        problem:
+          "팀원 PC의 개발 서버가 요청을 실제 서버로 넘길 때 로그인 쿠키를 전달하지 않아, 팀원 환경에서 로그인이 되지 않았습니다.",
+        solution:
+          "요청을 넘길 때는 cookie를, 응답을 돌려줄 때는 set-cookie를 함께 전달하도록 수정했습니다. 그 밖의 헤더는 기존처럼 넘기지 않았습니다.",
+        result:
+          "실제 서버의 동작은 바꾸지 않고, 팀원 PC에서도 로그인 쿠키가 브라우저와 서버 사이에 전달되도록 했습니다.",
+      },
+      links: {
+        github: "https://github.com/EDaegam/cloud-malware-predictive-detection",
+        docs: "",
+        demo: "",
+        video: "", // 시연 영상 링크 입력란
+      },
+    },
+    {
+      id: 3,
+      number: "03",
       title: "Frade · 실시간 주식 모의투자 플랫폼",
       period: "2026.08.20 - 2026.09.08 (총 20일)",
       role: "5인 팀 · 팀원",
@@ -139,8 +187,8 @@ const PORTFOLIO_DATA = {
       },
     },
     {
-      id: 3,
-      number: "03",
+      id: 4,
+      number: "04",
       title: "니옷내옷 · 코디 매칭 및 옷장 공유 서비스",
       period: "2026.08.07 - 2026.09.02 (총 27일)",
       role: "2인 팀 · 프론트엔드",
@@ -201,7 +249,7 @@ export default function App() {
           <nav className="nav-links">
             <a href="#about">소개</a>
             <a href="#skills">기술 스택</a>
-            <a href="#projects">프로젝트 (3)</a>
+            <a href="#projects">프로젝트 ({projects.length})</a>
             {profile.githubUrl && (
               <a
                 href={profile.githubUrl}
