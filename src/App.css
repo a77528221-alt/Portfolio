@@ -503,7 +503,8 @@
 }
 
 .project-block h4,
-.project-trouble h4 {
+.project-trouble h4,
+.project-extra h4 {
   font-size: 15px;
   font-weight: 800;
   color: #0f172a;
@@ -514,14 +515,16 @@
   color: #1d4ed8;
 }
 
-.project-block ul {
+.project-block ul,
+.project-extra ul {
   padding-left: 18px;
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
 
-.project-block li {
+.project-block li,
+.project-extra li {
   font-size: 14.5px;
   color: #334155;
   line-height: 1.6;
@@ -532,6 +535,15 @@
 .project-trouble {
   padding-top: 24px;
   border-top: 1px solid #e2e8f0;
+}
+
+.project-extra {
+  padding-top: 24px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.project-extra ul {
+  margin-bottom: 14px;
 }
 
 .project-trouble h4 span {

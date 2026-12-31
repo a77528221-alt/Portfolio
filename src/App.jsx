@@ -100,6 +100,11 @@ const PORTFOLIO_DATA = {
         demo: "https://jette-yak-portfolio-demo.onrender.com/login",
         video: "https://youtu.be/I-fsd66Os_8",
       },
+      // 팀 프로젝트가 끝난 뒤 개인으로 학습한 내용
+      extraStudy: {
+        text: "팀 프로젝트 종료 후 Spring Boot, PostgreSQL, JPA(캘린더), Spring Security, TypeScript 전환 학습 (AI 도구 활용)",
+        link: "https://github.com/a77528221-alt/jette-yak-spring-boot",
+      },
     },
     {
       id: 2,
@@ -513,6 +518,23 @@ export default function App() {
                         <dd>{proj.troubleshooting.result}</dd>
                       </div>
                     </dl>
+                  </section>
+                )}
+
+                {/* 개인 추가 학습 (있는 프로젝트만 표시) */}
+                {proj.extraStudy && (
+                  <section className="project-extra">
+                    <h4>개인 추가 학습</h4>
+                    <ul>
+                      <li>{proj.extraStudy.text}</li>
+                    </ul>
+                    <a
+                      href={proj.extraStudy.link}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="link-btn secondary">
+                      학습 저장소 ↗
+                    </a>
                   </section>
                 )}
               </article>
