@@ -134,8 +134,8 @@ const PORTFOLIO_DATA = {
           "같은 용접 사진에서 오탐이 0건으로 줄었습니다. 실내 화재 탐지율은 95.3%에서 94.0%로 조금 낮아져, 사진에서 놓친 화재는 센서로도 확인하도록 했습니다.",
       },
       links: {
-        github: "https://github.com/EDaegam/safety-119-auto-call",
-        docs: "https://edaegam.github.io/safety-119-auto-call/docs/presentation/plan-presentation.html",
+        github: "https://github.com/a77528221-alt/safety-119-auto-call",
+        docs: "https://a77528221-alt.github.io/safety-119-auto-call/docs/presentation/plan-presentation.html",
         demo: "",
         video: "https://youtu.be/oFRip--FRzo",
       },
@@ -152,7 +152,7 @@ const PORTFOLIO_DATA = {
       tags: ["Python", "FastAPI", "MySQL", "scikit-learn", "XGBoost", "React"],
       // 팀 공개 저장소의 대시보드 화면 (특정 커밋으로 고정)
       image:
-        "https://raw.githubusercontent.com/EDaegam/cloud-malware-predictive-detection/fe999dc53ff0d143250e987931b56aaa2153e6af/app/frontend/public/slides/dashboard.png",
+        "https://raw.githubusercontent.com/a77528221-alt/cloud-malware-predictive-detection/fe999dc53ff0d143250e987931b56aaa2153e6af/app/frontend/public/slides/dashboard.png",
       features: [
         "5개 모델을 같은 조건에서 비교해 최종 모델(XGBoost) 선정",
         "JSON 단건 검사와 CSV 일괄 검사",
@@ -175,7 +175,7 @@ const PORTFOLIO_DATA = {
           "실제 서버의 동작은 바꾸지 않고, 팀원 PC에서도 로그인 쿠키가 브라우저와 서버 사이에 전달되도록 했습니다.",
       },
       links: {
-        github: "https://github.com/EDaegam/cloud-malware-predictive-detection",
+        github: "https://github.com/a77528221-alt/cloud-malware-predictive-detection",
         docs: "",
         demo: "",
         video: "", // 시연 영상 링크 입력란
