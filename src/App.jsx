@@ -135,7 +135,7 @@ const PORTFOLIO_DATA = {
       },
       links: {
         github: "https://github.com/EDaegam/safety-119-auto-call",
-        docs: "",
+        docs: "https://edaegam.github.io/safety-119-auto-call/docs/presentation/plan-presentation.html",
         demo: "",
         video: "https://youtu.be/oFRip--FRzo",
       },
@@ -450,7 +450,7 @@ export default function App() {
                           target="_blank"
                           rel="noreferrer"
                           className="link-btn secondary">
-                          상세 문서 ↗
+                          자료 ↗
                         </a>
                       )}
                       {proj.links.github && (
