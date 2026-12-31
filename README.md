@@ -1,16 +1,30 @@
-# React + Vite
+# 조예나 포트폴리오
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> API 설계와 데이터 처리에 강점을 두고, 화면까지 연결하는 풀스택 개발자의 포트폴리오
 
-Currently, two official plugins are available:
+**사이트**: https://portfolio-ncgv.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 프로젝트
 
-## React Compiler
+| 프로젝트 | 소개 | 인원 | 저장소 |
+|---|---|---|---|
+| 제때약 | 본인과 가족의 복약 일정을 관리하는 웹/PWA 서비스 | 4인 팀 (팀장) | [GitHub](https://github.com/a77528221-alt/Jette-Yak) |
+| 안전 감지 자동화 119 호출 서비스 | 센서와 CCTV 사진으로 화재를 판정하는 모의 119 접수 서비스 | 3인 팀 | [GitHub](https://github.com/a77528221-alt/safety-119-auto-call) |
+| 클라우드 악성코드 탐지 시스템 | AI 모델로 악성 파일을 판정하고 기록을 관리하는 서비스 | 3인 팀 | [GitHub](https://github.com/a77528221-alt/cloud-malware-predictive-detection) |
+| Frade | 실제 시세 기반 주식 모의투자 플랫폼 | 5인 팀 | [GitHub](https://github.com/a77528221-alt/frade) |
+| 니옷내옷 | 두 캐릭터의 옷을 코디하는 참여형 웹 게임 | 2인 팀 | [GitHub](https://github.com/a77528221-alt/niotneot) |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**개인 추가 학습**: [제때약 Spring Boot 전환](https://github.com/a77528221-alt/jette-yak-spring-boot) (AI 도구 활용)
 
-## Expanding the ESLint configuration
+## 사이트 기술
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19, Vite, CSS, Vercel 배포
+
+## 실행 방법
+
+```bash
+npm install
+npm run dev
+```
+
+프로필과 프로젝트 내용은 `src/App.jsx`의 `PORTFOLIO_DATA`에서 수정
